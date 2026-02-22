@@ -1,0 +1,7 @@
+//arch = zynq; split = false; format = BIN
+the_ROM_image:
+{
+	[bootloader]D:/vitis_workspace/pluto_platform_adi/export/pluto_platform_adi/sw/pluto_platform_adi/boot/fsbl.elf
+	D:/vitis_workspace/pluto_adi_proj/_ide/bitstream/system_top.bit
+	[load = 0x00100000, startup = 0x00100000]D:/vitis_workspace/pluto_adi_proj/Debug/pluto_adi.bin
+}

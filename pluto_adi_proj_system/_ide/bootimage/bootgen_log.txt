@@ -1,0 +1,3 @@
+[TRACE]  : Command Line parsing started
+[TRACE]  : Command: -arch zynq -image pluto_adi_proj_system.bif -read BOOT.bin -log trace
+[INFO]   : Command line parsing completed successfully

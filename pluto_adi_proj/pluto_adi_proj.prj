@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="pluto_adi_proj" location="D:/vitis_workspace/pluto_adi_proj" platform="D:/vitis_workspace/pluto_platform_adi/export/pluto_platform_adi/pluto_platform_adi.xpfm" platformUID="xilinx:::0.0(custom)" systemProject="pluto_adi_proj_system" sysConfig="pluto_platform_adi" runtime="cpp" cpu="freertos10_xilinx_ps7_cortexa9_0" cpuInstance="ps7_cortexa9_0" os="freertos10_xilinx" mssSignature="e7dd0d973841eb15fec826ab91dc374b">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.813979084">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.1095905587" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="empty_application"/>
+</sdkproject:SdkProject>
